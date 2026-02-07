@@ -1,0 +1,2 @@
+# AutoDomBot
+Repo instalator
